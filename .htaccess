@@ -1,0 +1,35 @@
+RewriteEngine on
+
+RewriteRule ^home$ ?module= [L]
+RewriteRule ^kontak$ ?module=kontak [L]
+RewriteRule ^tentang$ ?module=tentang [L]
+
+RewriteRule ^daftar$ ?module=daftar [L]
+RewriteRule ^pengaturan$ ?module=pengaturan [L]
+RewriteRule ^akun$ ?module=akun [L]
+RewriteRule ^cari$ ?module=cari [L]
+RewriteRule ^hasil_cari$ ?module=hasil_cari [L]
+RewriteRule ^adopt$ ?module=adopt [L]
+RewriteRule ^message$ ?module=message [L]
+
+RewriteRule ^dashboard$ ?module=dashboard [L]
+RewriteRule ^halaman$ ?module=halaman [L]
+RewriteRule ^detail_halaman-(.*)\.php$ ?module=detail_halaman&id=$1 [L]
+RewriteRule ^m_akun$ ?module=m_akun [L]
+RewriteRule ^blokir_user-(.*)\.php$ ?module=blokir_user&id=$1 [L]
+RewriteRule ^buka_blokir_user-(.*)\.php$ ?module=buka_blokir_user&id=$1 [L]
+RewriteRule ^issue$ ?module=issue [L]
+
+RewriteRule ^request$ ?module=request [L]
+RewriteRule ^m_kucing$ ?module=m_kucing [L]
+RewriteRule ^tambah_kucing$ ?module=tambah_kucing [L]
+RewriteRule ^update_kucing-(.*)\.php$ ?module=update_kucing&id=$1 [L]
+RewriteRule ^hapus_kucing-(.*)\.php$ ?module=hapus_kucing&id=$1 [L]
+RewriteRule ^teradopsi-(.*)\.php$ ?module=teradopsi&id=$1 [L]
+
+RewriteRule ^report-(.*)\.php$ ?module=report&id=$1 [L]
+RewriteRule ^detail_kucing-(.*)\.php$ ?module=detail_kucing&id=$1 [L]
+RewriteRule ^pertanyaan-(.*)\.php$ ?module=pertanyaan&id=$1 [L]
+RewriteRule ^baca_message-(.*)\.php$ ?module=baca_message&id=$1 [L]
+
+Options All -Indexes

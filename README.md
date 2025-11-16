@@ -77,5 +77,10 @@ Tambahkan file `LICENSE` sesuai pilihan Anda. Jika tidak yakin, gunakan `MIT` se
 ## Kontak
 Jika ingin saya bantu menyesuaikan README (mis. menambahkan kredensial default, badge, screenshot, atau instruksi deploy), beri tahu detail apa yang ingin ditambahkan.
 
+## Kredit
+**Dikembangkan oleh:** Khairul Adha  
+**Email:** r4dioz.88@gmail.com  
+**Website:** [www.rainbowcodec.com](http://www.rainbowcodec.com)
+
 ---
 Catatan: README ini dibuat berdasarkan struktur file di proyek. Jika ada konfigurasi khusus lain (mis. environment variables, cron jobs, atau layanan pihak ketiga), tambahkan informasi tersebut agar pengguna lain mudah menjalankan aplikasi.
